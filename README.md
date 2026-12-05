@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Senthuran S | **Reg. No.:** |26010905 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 05/12/2026| **Batch / Section:** |19EE305 |
 
 ---
 
@@ -47,39 +47,42 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-*[ Insert the direct connection circuit diagram here ]*
+<img width="1600" height="1196" alt="image" src="https://github.com/user-attachments/assets/34b646a0-a8e2-4bf9-a669-5a0517ccf593" />
+
 
 **Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+<img width="1600" height="877" alt="image" src="https://github.com/user-attachments/assets/a3d2f31d-d84a-4aa9-baf0-f842922622a4" />
+
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |OFF |OFF |ON |
+| 2 | OFF| ON| OFF|
+| 3 | ON| OFF| OFF|
+| 4 | ON| ON| ON|
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
 
-*[ Insert the cross connection circuit diagram here ]*
+<img width="1600" height="902" alt="image" src="https://github.com/user-attachments/assets/f3252a84-1438-4652-ba4a-0f2ea2fe406c" />
+
 
 **Figure 2:** Staircase wiring – cross connection
 
 ### Tabulation 2: Truth table – cross connection
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+<img width="1600" height="790" alt="image" src="https://github.com/user-attachments/assets/7970acac-227e-42cb-94d7-f871f44a4c5a" />
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 | OFF| OFF| OFF|
+| 2 | OFF| ON| ON|
+| 3 | ON| OFF| ON|
+| 4 | ON|ON | OFF|
 
 ## SIMULATION USING PROTEUS
 
@@ -87,13 +90,12 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 
 ### A. Direct connection – simulation
 
-*[ Paste the Proteus direct connection simulation screenshot here ]*
-
+<img width="1920" height="1080" alt="EXP 3 b1" src="https://github.com/user-attachments/assets/4d56beba-48cd-46e9-97b4-c92fae6dee6b" />
 **Figure 3:** Proteus simulation – direct connection
 
 ### B. Cross connection – simulation
 
-*[ Paste the Proteus cross connection simulation screenshot here ]*
+<img width="1920" height="1080" alt="EXP 3 a1" src="https://github.com/user-attachments/assets/3069d52e-833b-445a-a68a-fe5e0e147ca2" />
 
 **Figure 4:** Proteus simulation – cross connection
 
